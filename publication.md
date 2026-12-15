@@ -10,6 +10,7 @@ title: Publications
 ### Journal Papers
 
 #### Works in progress
+1. Shabani, F., **Song, J.Y.(*)**, Dargi. M., Gago. O., Hedayat. A, Tupa. N., Roqu. C., Gonzales. J., Pareja. J., Sosa. H. Monitoring Fracture Evolution in Mortars Containing Tailings-Based Supplementary Cementitious Materials Using Acoustic Emission and Digital Image Correlation **SUbmitted**
 1. Kun, Z., **Song, J.Y.(*)**, Yu. Y., Hedayat. A., and Rostami. J. Acoustic Emission Monitoring of Punch Penetration Tests: Energy Ratios and Practical Sensor Configurations for Brittleness Assessment **Submitted**.
 1. **Song, J.Y.(+)**, Sun, Y.(+)(*), Cattania, C., and McLaskey, G.C. Experimental and Numerical Modeling of Earthquake Rupture Interactions Across Multiple Asperities and Barriers **Submitted**
 1.	**Song, J.Y.(*)**, Butt, A., Zerpa, L., and Hedayat, A. Characteristics of Constant-Pressure Hydraulic Fracturing in Sandstone: A Laboratory Investigation Using Active and Passive Acoustic Emission Monitoring **Submitted**.
